@@ -276,3 +276,29 @@ footer.null-site-footer {
 @media (max-width:767px) {
   footer.null-site-footer { background-size:100% min(250px, 100%); }
 }
+
+/* Dated launch status: compact, full-width strip using the canonical NULL CTA gradient. */
+.null-launch-update {
+  position:relative;
+  width:100%;
+  background:linear-gradient(90deg,#7c3aed 0%,#6d28d9 50%,#5b21b6 100%);
+  color:#fff;
+  text-align:center;
+}
+.null-launch-update__inner {
+  max-width:1100px;
+  margin:0 auto;
+  padding:8px 20px;
+  font:500 11.5px/1.5 Inter,Arial,sans-serif;
+}
+.null-launch-update__date {
+  display:inline-block;
+  margin-right:6px;
+  font-weight:700;
+  letter-spacing:.025em;
+  white-space:nowrap;
+}
+@media(max-width:767px) {
+  .null-launch-update__inner {padding:8px 14px;font-size:10.5px;line-height:1.5;}
+  .null-launch-update__date {margin-right:4px;}
+}
