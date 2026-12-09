@@ -73,3 +73,56 @@
     max-width: none;
   }
 }
+
+/* Overlay the header on the campaign, exactly as on the shop homepage.
+   The former mobile lineup has a negative 60px margin which cropped the fade. */
+body > .null-site-header {
+  position: sticky !important;
+  top: 0;
+  z-index: 80;
+  height: 57px;
+  margin-bottom: -57px;
+  background: transparent !important;
+  border-bottom-color: transparent !important;
+  box-shadow: none !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  transition: background-color .18s ease, border-color .18s ease;
+}
+body > .null-site-header.null-hero-header-scrolled,
+body > .null-site-header:has(.null-nav-trigger[aria-expanded="true"]) {
+  background: rgba(3,3,5,.97) !important;
+  border-bottom-color: rgba(255,255,255,.12) !important;
+}
+body > .null-site-header .null-header-inner { height: 56px !important; }
+body > .null-site-header .null-nav-panel {
+  height: calc(100vh - 57px);
+  height: calc(100dvh - 57px);
+  max-height: calc(100vh - 57px);
+  max-height: calc(100dvh - 57px);
+}
+@supports (overflow: clip) {
+  body:not(.null-privacy-open):not(.null-success-open):not(.null-nav-open) { overflow-x: clip; }
+}
+#top.null-hero-section { scroll-margin-top: 0; }
+#top.null-hero-section + #products.null-lineup {
+  margin-top: 0 !important;
+  background-color: #030305;
+}
+@media (min-width: 768px) {
+  #top.null-hero-section { padding: 72px 0 24px !important; }
+  #top.null-hero-section + #products.null-lineup { padding-top: 38px !important; }
+}
+@media (max-width: 767px) {
+  body > .null-site-header .null-header-inner { padding: 0 16px; }
+  #top.null-hero-section {
+    min-height: 110vw !important;
+    padding: 88px 0 36px !important;
+    background-size: 100% 110vw, 100% 110vw !important;
+  }
+  #top.null-hero-section > div:first-child { padding: 0 16px; }
+  #top.null-hero-section + #products.null-lineup { padding-top: 25px !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body > .null-site-header { transition: none; }
+}

@@ -1726,7 +1726,7 @@
     .null-nav-signup { min-height: 0; flex-shrink: 1; overflow-y: auto; }
   </style>
   <!-- NULL navigation stylesheet placement validated for deployment. -->
-  <link rel="stylesheet" href="/assets/hero.css">
+  <link rel="stylesheet" href="/assets/hero.css?v=2">
 </head>
 <body class="selection:bg-purple-600 selection:text-white">
 
@@ -3189,5 +3189,15 @@
       });
     })();
   </script>
+<script id="null-hero-header-state">
+(function () {
+  var header = document.querySelector('.null-site-header');
+  if (!header) return;
+  function sync() { header.classList.toggle('null-hero-header-scrolled', window.scrollY > 8); }
+  sync();
+  window.addEventListener('scroll', sync, {passive: true});
+  window.addEventListener('pageshow', sync);
+})();
+</script>
 </body>
 </html>
