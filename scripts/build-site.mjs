@@ -15,6 +15,11 @@ for (const language of languages) {
 rmSync(output, { recursive: true, force: true });
 mkdirSync(output, { recursive: true });
 cpSync('index.html', join(output, 'index.html'));
+// Publish only the shared public hero assets.
+mkdirSync(join(output, 'assets'), { recursive: true });
+for (const asset of ['hero.css', 'hero-desktop.webp', 'hero-mobile.webp']) {
+  cpSync(join('assets', asset), join(output, 'assets', asset));
+}
 for (const language of languages) {
   mkdirSync(join(output, language), { recursive: true });
   cpSync(join(language, 'index.html'), join(output, language, 'index.html'));

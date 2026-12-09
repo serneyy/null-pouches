@@ -1,0 +1,75 @@
+/* NULL campaign hero: shared artwork and fade from the WooCommerce homepage.
+   Keep the landing's own heading, signup form, consent and header. */
+#top.null-hero-section {
+  box-sizing: border-box;
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background-color: #030305;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+#top.null-hero-section > div:first-child {
+  width: 100%;
+  position: relative;
+  z-index: 2;
+  box-sizing: border-box;
+}
+#top.null-hero-section .null-hero-grid {
+  display: block;
+  position: relative;
+  min-height: 0;
+  height: auto;
+}
+#top.null-hero-section .null-hero-copy {
+  position: relative;
+  z-index: 3;
+  padding: 0;
+  transform: none;
+}
+#top.null-hero-section .null-hero-copy h1 {
+  text-shadow: 0 2px 15px rgba(0,0,0,.4);
+}
+#top.null-hero-section .null-hero-copy > p:not(#waitlist-feedback) {
+  text-shadow: 0 2px 12px rgba(0,0,0,.55);
+}
+#top.null-hero-section .null-hero-media { display: none !important; }
+@media (min-width: 768px) {
+  #top.null-hero-section {
+    min-height: max(350px,31.25vw);
+    height: auto;
+    padding: 32px 0 24px;
+    background-image:
+      linear-gradient(to bottom,transparent 55%,rgba(0,0,0,.025) 60%,rgba(0,0,0,.09) 66%,rgba(0,0,0,.21) 73%,rgba(0,0,0,.39) 80%,rgba(0,0,0,.64) 87%,rgba(0,0,0,.86) 94%,rgba(3,3,5,.97) 98%,#030305 100%),
+      linear-gradient(90deg,rgba(0,0,0,.83),rgba(0,0,0,.68) 27%,rgba(0,0,0,.16) 52%,transparent 77%),
+      url("./hero-desktop.webp");
+  }
+  #top.null-hero-section .null-hero-copy {
+    width: min(100%, max(435px, 44%));
+    max-width: 540px;
+  }
+}
+@media (max-width: 767px) {
+  #top.null-hero-section {
+    flex-direction: column;
+    justify-content: center;
+    min-height: 110vw;
+    height: auto;
+    padding: 24px 0 32px;
+    background-image:
+      linear-gradient(to bottom,rgba(0,0,0,.27) 0%,rgba(0,0,0,.34) 35%,rgba(0,0,0,.38) 68%,rgba(0,0,0,.45) 76%,rgba(0,0,0,.62) 85%,rgba(0,0,0,.82) 93%,#030305 100%),
+      url("./hero-mobile.webp");
+    background-size: 100% 110vw, 100% 110vw;
+    background-position: center top;
+  }
+  #top.null-hero-section .null-hero-copy {
+    width: 100%;
+    max-width: none;
+  }
+}
