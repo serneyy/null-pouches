@@ -265,3 +265,14 @@ body > .null-site-header .null-nav-panel {
     margin-inline:auto;
   }
 }
+
+/* Landing footer finish: shorter version of the storefront purple fade. */
+footer.null-site-footer {
+  background: #030305 linear-gradient(180deg,
+    #030305 0%, #0a0812 18%, #110b1f 39%, #191029 60%,
+    #211533 80%, #2a1a42 100%) no-repeat center bottom;
+  background-size: 100% min(180px, 100%);
+}
+@media (max-width:767px) {
+  footer.null-site-footer { background-size:100% min(250px, 100%); }
+}
