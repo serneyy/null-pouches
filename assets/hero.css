@@ -119,6 +119,8 @@ body > .null-site-header .null-nav-panel {
     min-height: 110vw !important;
     padding: 88px 0 36px !important;
     background-size: 100% 110vw, 100% 110vw !important;
+    /* Raise both the artwork and its gradient together to retain the seamless fade. */
+    background-position: center calc(-1 * clamp(36px, 14vw, 64px)), center calc(-1 * clamp(36px, 14vw, 64px)) !important;
   }
   #top.null-hero-section > div:first-child { padding: 0 16px; }
   #top.null-hero-section + #products.null-lineup { padding-top: 25px !important; }
