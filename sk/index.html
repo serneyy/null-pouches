@@ -1732,7 +1732,7 @@
     .null-nav-signup { min-height: 0; flex-shrink: 1; overflow-y: auto; }
   </style>
   <!-- NULL navigation stylesheet placement validated for deployment. -->
-  <link rel="stylesheet" href="/assets/hero.css?v=6">
+  <link rel="stylesheet" href="/assets/hero.css?v=7">
 </head>
 <body class="selection:bg-purple-600 selection:text-white">
 
@@ -2187,12 +2187,8 @@
       <!-- Header Row with Right CTA Button -->
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
         <div>
-          <span class="block text-[11px] font-bold uppercase tracking-[0.08em] text-[#8b5cf6] mb-2.5">
-            Časté otázky
-          </span>
           <h2 class="font-display font-bold text-[26px] sm:text-[33px] leading-[1.15] text-white">
-            Časté<br />
-            otázky.
+            Časté otázky.
           </h2>
         </div>
 
@@ -2207,131 +2203,69 @@
 
       <!-- Accordion Box -->
       <div class="faq-container overflow-hidden">
-
-        <!-- Question 1 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Obsahujú vrecúška NULL nikotín?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-            Nie. Všetky vrecúška NULL sú 100 % bez nikotínu aj tabaku. Obsahujú iba funkčné zložky podložené vedeckými poznatkami, napríklad nootropiká, prírodný kofeín, adaptogény a látky určené na podporu spánku.
-          </p>
-          </div>
-        </div>
-
-        <!-- Question 2 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Sú vrecúška NULL bezpečné?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-            Áno. Vrecúška NULL sú vyrobené z rastlinných vlákien vhodných na kontakt s potravinami. Obsahujú dôkladne testované funkčné vitamíny, aminokyseliny a rastlinné extrakty v bezpečných a účinných dávkach.
-          </p>
-          </div>
-        </div>
-
-        <!-- Question 3 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Ako fungujú?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-            Jednoducho vlož jedno vrecúško medzi hornú peru a ďasno. Aktívne látky sa rýchlo vstrebávajú cez ústnu sliznicu, aby podporili sústredenie, energiu alebo uvoľnenie. A to bez dymu či cukru.
-          </p>
-          </div>
-        </div>
-
-        <!-- Question 4 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Kedy bude NULL dostupný?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-1"><span>Obsahuje NULL nikotín?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-1" class="faq-answer px-5 sm:px-6"><div><p>NULL znamená nula. Všetky naše vrecúška obsahujú <strong>0 % nikotínu a 0 % tabaku</strong>.</p><p>Namiesto nich obsahujú funkčné ingrediencie vybrané pre rôzne momenty tvojho dňa.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-2"><span>Je NULL bezpečný?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-2" class="faq-answer px-5 sm:px-6"><div><p>Áno, <strong>pri správnom používaní a dodržiavaní odporúčaného dávkovania</strong>.</p><p>Naše vrecúška vyrábame v certifikovanom výrobnom závode s dôrazom na kvalitu a kontrolované výrobné procesy.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-3"><span>Ako sa NULL používa?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-3" class="faq-answer px-5 sm:px-6"><div><p>Jednoducho si vlož vrecúško <strong>medzi hornú peru a ďasno</strong>.</p><p>Žiadne miešanie, žiadna voda, žiadna príprava. Po použití ho vyber a vyhoď.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-4"><span>Ako dlho mám nechať vrecúško pod perou?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-4" class="faq-answer px-5 sm:px-6"><div><p>Vrecúško odporúčame používať maximálne <strong>45 minút</strong>. Vrecúška NULL sme navrhli tak, aby si si ich výraznú chuť mohol vychutnávať čo najdlhšie.</p><p>Účinok jednotlivých ingrediencií môže pretrvávať aj po vybratí vrecúška.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-5"><span>Môžem prehĺtať sliny?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-5" class="faq-answer px-5 sm:px-6"><div><p>Áno! Počas používania môžeš <strong>prirodzene prehĺtať sliny</strong>.</p><p>Nemusíš nič vypľúvať. <strong>Samotné vrecúško však neprehĺtaj.</strong></p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-6"><span>Môžem NULL používať každý deň?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-6" class="faq-answer px-5 sm:px-6"><div><p>Áno! NULL sme vytvorili ako súčasť tvojej každodennej rutiny.</p><p>Pri každom variante odporúčame dodržiavať <strong>odporúčanú dennú dávku uvedenú na balení</strong>.</p></div></div></div>
+<div id="null-faq-extra" class="null-faq-extra"><div class="null-faq-extra-inner">
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-7"><span>Kedy bude NULL dostupný?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-7" class="faq-answer px-5 sm:px-6"><div><p class="pb-4 text-[13px] leading-relaxed text-white/60">
             Práve pripravujeme našu prvú limitovanú výrobnú várku. Pridaj svoj e-mail na čakaciu listinu a získaj prednostné informácie o spustení aj prístup k exkluzívnym úvodným cenám skôr než ostatní.
-          </p>
-          </div>
-        </div>
-
-        <!-- Question 5 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Môžem ich používať každý deň?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-            Samozrejme. Vrecúška NULL sú navrhnuté ako jednoduchý každodenný rituál bez nikotínu. Siahni po FOCUS, keď sa chceš naplno sústrediť na prácu či učenie, po ENERGY pred tréningom alebo počas nabitého popoludnia a po SLEEP, keď chceš večer prirodzene vypnúť.
-          </p>
-          </div>
-        </div>
-
-        <!-- Question 6: Manufacturing -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Kde sa vyrábajú vrecúška NULL?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-            Vrecúška NULL sa vyrábajú v Estónsku, v certifikovanom výrobnom závode v Európe. Sme hrdí na to, že pochádzajú z Európskej únie.
-          </p>
-          </div>
-        </div>
-
-
-        <!-- Question 7: Team behind NULL -->
-        <div class="faq-item null-team-faq">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Kto stojí za značkou NULL?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">NULL je nová značka, no tím, ktorý za ňou stojí, rozhodne nie je žiadnym nováčikom.</p>
+          </p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-8"><span>Je NULL návykový?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-8" class="faq-answer px-5 sm:px-6"><div><p>NULL <strong>neobsahuje návykový nikotín</strong>.</p><p>Pri variante ENERGY však treba počítať s obsahom <strong>kofeínu, ktorý môže pri pravidelnom používaní viesť k návyku</strong>.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-9"><span>Je mravčenie pod perou normálne?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-9" class="faq-answer px-5 sm:px-6"><div><p>Áno! <strong>Mravčenie</strong> môže sprevádzať uvoľňovanie ingrediencií z vrecúška.</p><p><strong>Najintenzívnejší pocit má NULL ENERGY</strong>, pri ktorom sme zámerne zvolili výraznejší senzorický efekt, pretože vieme, že niektorí z vás sú naň zvyknutí z nikotínových vrecúšok.</p><p><strong>Pri bolesti alebo podráždení vrecúško vyber.</strong></p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-10"><span>Môžem kombinovať varianty NULL?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-10" class="faq-answer px-5 sm:px-6"><div><p><strong>FOCUS, ENERGY a SLEEP</strong> sme vytvorili pre rôzne momenty tvojho dňa.</p><p>Pri ich kombinovaní však vždy zohľadni <strong>zloženie a odporúčané dávkovanie</strong> jednotlivých receptúr.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-11"><span>Môžem jedno vrecúško použiť viackrát?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-11" class="faq-answer px-5 sm:px-6"><div><p>Každé vrecúško je určené na <strong>jednorazové použitie</strong>. Pre ďalšie použitie jednoducho siahni po novom.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-12"><span>Potrebujem skúsenosti s vrecúškami?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-12" class="faq-answer px-5 sm:px-6"><div><p>Vôbec nie! <strong>NULL je jednoduchý na používanie</strong>, aj keď si podobný produkt ešte nikdy nevyskúšal.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-13"><span>Kde sa vyrába NULL?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-13" class="faq-answer px-5 sm:px-6"><div><p>Made in Europe. Všetky naše vrecúška sa vyrábajú v modernom, <strong>ISO certifikovanom výrobnom závode v Tallinne v Estónsku</strong>.</p><p>Od výberu surovín až po finálne balenie kladieme dôraz na kvalitu, hygienu a konzistentnosť každého produktu.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-14"><span>Môžem NULL používať na verejnosti?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-14" class="faq-answer px-5 sm:px-6"><div><p>Jasné! <strong>Vrecúška sú diskrétne</strong>, nepotrebuješ vodu ani žiadnu prípravu. Jednoducho si ich vezmeš kamkoľvek.</p></div></div></div>
+<div class="faq-item null-team-faq"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-15"><span>Kto stojí za značkou NULL?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-15" class="faq-answer px-5 sm:px-6"><div><p class="pb-4 text-[13px] leading-relaxed text-white/60">NULL je nová značka, no tím, ktorý za ňou stojí, rozhodne nie je žiadnym nováčikom.</p>
             <p class="pb-4 text-[13px] leading-relaxed text-white/60">Za NULL stoja ľudia, ktorí vybudovali aj <a href="https://teenwear.eu/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:text-white">Teenwear.eu</a>, internetový obchod s módou, ktorý obsluhuje zákazníkov z rôznych krajín Európy.</p>
             <p class="pb-4 text-[13px] leading-relaxed text-white/60">Máme za sebou skúsenosti s medzinárodným predajom, pripravený sklad na Slovensku a zazmluvnených dopravných partnerov.</p>
             <p class="pb-4 text-[13px] leading-relaxed text-white/60">Vďaka tomu máme všetko potrebné na to, aby sme NULL už čoskoro uviedli na trh a postupne ho priniesli zákazníkom naprieč Európou.</p>
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60"><strong class="text-white/90">Nová značka. Skúsený tím. Veľké plány.</strong></p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+            <p class="pb-4 text-[13px] leading-relaxed text-white/60"><strong class="text-white/90">Nová značka. Skúsený tím. Veľké plány.</strong></p></div></div></div>
+</div></div>
+</div>
+<div class="null-faq-more-wrap"><button type="button" class="null-faq-more" aria-expanded="false" aria-controls="null-faq-extra" hidden data-more="ZOBRAZIŤ ĎALŠIE OTÁZKY (9)" data-less="ZOBRAZIŤ MENEJ"><span>ZOBRAZIŤ ĎALŠIE OTÁZKY (9)</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+<script id="null-general-faq-interaction">
+(function(){
+  var root=document.getElementById('faq');
+  if(!root)return;
+  var extra=root.querySelector('#null-faq-extra'),more=root.querySelector('.null-faq-more'),box=root.querySelector('.faq-container');
+  if(!extra||!more||!box)return;
+  var rows=Array.from(box.querySelectorAll('.faq-item'));
+  function setOpen(row,open){
+    row.classList.toggle('active',open);
+    var button=row.querySelector('button'),answer=row.querySelector('.faq-answer');
+    button.setAttribute('aria-expanded',String(open));
+    answer.setAttribute('aria-hidden',String(!open));
+    answer.inert=!open;
+  }
+  rows.forEach(function(row){
+    setOpen(row,false);
+    row.querySelector('button').addEventListener('click',function(){
+      var open=!row.classList.contains('active');
+      rows.forEach(function(other){setOpen(other,other===row&&open);});
+    });
+  });
+  extra.classList.add('is-collapsed');
+  extra.inert=true;
+  extra.setAttribute('aria-hidden','true');
+  more.hidden=false;
+  more.addEventListener('click',function(){
+    var open=more.getAttribute('aria-expanded')!=='true';
+    if(!open)extra.querySelectorAll('.faq-item.active').forEach(function(row){setOpen(row,false);});
+    extra.classList.toggle('is-collapsed',!open);
+    extra.inert=!open;
+    extra.setAttribute('aria-hidden',String(!open));
+    more.setAttribute('aria-expanded',String(open));
+    more.querySelector('span').textContent=open?more.dataset.less:more.dataset.more;
+  });
+})();
+</script>
+</div>
+</section>
 
 
   <!-- ======================================================================= -->

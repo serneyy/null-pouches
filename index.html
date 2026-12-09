@@ -1778,7 +1778,7 @@
     .null-nav-signup { min-height: 0; flex-shrink: 1; overflow-y: auto; }
   </style>
   <!-- NULL navigation stylesheet placement validated for deployment. -->
-  <link rel="stylesheet" href="/assets/hero.css?v=6">
+  <link rel="stylesheet" href="/assets/hero.css?v=7">
 </head>
 <body class="selection:bg-purple-600 selection:text-white">
 
@@ -2238,12 +2238,8 @@
       <!-- Header Row with Right CTA Button -->
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
         <div>
-          <span class="block text-[11px] font-bold uppercase tracking-[0.08em] text-[#8b5cf6] mb-2.5">
-            FAQ
-          </span>
           <h2 class="font-display font-bold text-[26px] sm:text-[33px] leading-[1.15] text-white">
-            Frequently asked<br />
-            questions.
+            Frequently asked questions.
           </h2>
         </div>
 
@@ -2258,131 +2254,69 @@
 
       <!-- Accordion Box -->
       <div class="faq-container overflow-hidden">
-
-        <!-- Question 1 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Do NULL pouches contain nicotine?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-              No. All NULL pouches are 100% nicotine-free and tobacco-free. They are formulated purely with science-backed functional ingredients like nootropics, natural caffeine, adaptogens, and sleep supporters.
-            </p>
-          </div>
-        </div>
-
-        <!-- Question 2 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Are NULL pouches safe?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-              Yes. NULL pouches are made with food-grade plant fibers and rigorously tested functional vitamins, amino acids, and botanical extracts in safe, effective dosages.
-            </p>
-          </div>
-        </div>
-
-        <!-- Question 3 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>How do they work?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-              Simply place one pouch between your upper lip and gum. The active ingredients are absorbed cleanly and rapidly through the oral mucosa for fast-acting focus, energy, or relaxation—without smoke or sugar.
-            </p>
-          </div>
-        </div>
-
-        <!-- Question 4 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>When will NULL launch?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-1"><span>Does NULL contain nicotine?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-1" class="faq-answer px-5 sm:px-6"><div><p>NULL means zero. All our pouches contain <strong>0% nicotine and 0% tobacco</strong>.</p><p>Instead, they contain functional ingredients selected for different moments of your day.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-2"><span>Is NULL safe?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-2" class="faq-answer px-5 sm:px-6"><div><p>Yes, <strong>when used correctly and according to the recommended dosage</strong>.</p><p>Our pouches are manufactured in a certified facility with an emphasis on quality and controlled production processes.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-3"><span>How do I use NULL?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-3" class="faq-answer px-5 sm:px-6"><div><p>Simply place a pouch <strong>between your upper lip and gum</strong>.</p><p>No mixing, no water, no preparation. After use, remove it and throw it away.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-4"><span>How long should I keep a pouch under my lip?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-4" class="faq-answer px-5 sm:px-6"><div><p>We recommend using a pouch for a maximum of <strong>45 minutes</strong>. We designed NULL pouches so you can enjoy their distinctive flavour for as long as possible.</p><p>The effects of individual ingredients may continue after you remove the pouch.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-5"><span>Can I swallow saliva?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-5" class="faq-answer px-5 sm:px-6"><div><p>Yes! You can <strong>swallow your saliva naturally</strong> during use.</p><p>There&#039;s no need to spit. <strong>Just don&#039;t swallow the pouch itself.</strong></p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-6"><span>Can I use NULL every day?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-6" class="faq-answer px-5 sm:px-6"><div><p>Yes! We created NULL to fit into your everyday routine.</p><p>For each variant, we recommend following the <strong>daily dose indicated on the packaging</strong>.</p></div></div></div>
+<div id="null-faq-extra" class="null-faq-extra"><div class="null-faq-extra-inner">
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-7"><span>When will NULL launch?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-7" class="faq-answer px-5 sm:px-6"><div><p class="pb-4 text-[13px] leading-relaxed text-white/60">
               We are preparing our first limited production drop soon. Join the waitlist above with your email address to get early access and exclusive launch pricing before anyone else.
-            </p>
-          </div>
-        </div>
-
-        <!-- Question 5 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Can I use them every day?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-              Absolutely. NULL pouches are designed as a clean daily ritual—use FOCUS for deep work, ENERGY before workouts or busy afternoons, and SLEEP to wind down naturally at night.
-            </p>
-          </div>
-        </div>
-
-        <!-- Question 6: Manufacturing -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Where are NULL pouches made?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-              NULL pouches are made in Estonia, Europe, at a certified manufacturing facility. Proudly made in the EU.
-            </p>
-          </div>
-        </div>
-
-
-        <!-- Question 7: Team behind NULL -->
-        <div class="faq-item null-team-faq">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Who is behind NULL?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">NULL is a new brand, but the team behind it is certainly no newcomer.</p>
+            </p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-8"><span>Is NULL addictive?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-8" class="faq-answer px-5 sm:px-6"><div><p>NULL contains <strong>no addictive nicotine</strong>.</p><p>However, ENERGY contains <strong>caffeine, which can lead to dependence with regular use</strong>.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-9"><span>Is tingling under the lip normal?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-9" class="faq-answer px-5 sm:px-6"><div><p>Yes! <strong>Tingling</strong> can accompany the release of ingredients from the pouch.</p><p><strong>NULL ENERGY has the most intense sensation</strong>, which we intentionally chose because we know some of you are familiar with it from nicotine pouches.</p><p><strong>If you experience pain or irritation, remove the pouch.</strong></p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-10"><span>Can I combine NULL variants?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-10" class="faq-answer px-5 sm:px-6"><div><p>We created <strong>FOCUS, ENERGY and SLEEP</strong> for different moments of your day.</p><p>When combining them, always consider the <strong>ingredients and recommended dosage</strong> of each formula.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-11"><span>Can I reuse a pouch?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-11" class="faq-answer px-5 sm:px-6"><div><p>Each pouch is designed for <strong>single use</strong>. Simply grab a fresh one next time.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-12"><span>Do I need experience using pouches?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-12" class="faq-answer px-5 sm:px-6"><div><p>Not at all! <strong>NULL is easy to use</strong>, even if you&#039;ve never tried a product like this before.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-13"><span>Where is NULL made?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-13" class="faq-answer px-5 sm:px-6"><div><p>Made in Europe. All our pouches are manufactured in a modern, <strong>ISO-certified production facility in Tallinn, Estonia</strong>.</p><p>From ingredient selection to final packaging, we focus on quality, hygiene and consistency in every product.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-14"><span>Can I use NULL in public?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-14" class="faq-answer px-5 sm:px-6"><div><p>Of course! <strong>Pouches are discreet</strong> and require no water or preparation. Simply take them wherever you go.</p></div></div></div>
+<div class="faq-item null-team-faq"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-15"><span>Who is behind NULL?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-15" class="faq-answer px-5 sm:px-6"><div><p class="pb-4 text-[13px] leading-relaxed text-white/60">NULL is a new brand, but the team behind it is certainly no newcomer.</p>
             <p class="pb-4 text-[13px] leading-relaxed text-white/60">The people behind NULL also built <a href="https://teenwear.eu/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:text-white">Teenwear.eu</a>, an online fashion store serving customers across different European countries.</p>
             <p class="pb-4 text-[13px] leading-relaxed text-white/60">We have experience in international sales, a warehouse ready in Slovakia, and contracted delivery partners.</p>
             <p class="pb-4 text-[13px] leading-relaxed text-white/60">That means we have everything in place to launch NULL soon and gradually bring it to customers across Europe.</p>
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60"><strong class="text-white/90">New brand. Experienced team. Big plans.</strong></p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+            <p class="pb-4 text-[13px] leading-relaxed text-white/60"><strong class="text-white/90">New brand. Experienced team. Big plans.</strong></p></div></div></div>
+</div></div>
+</div>
+<div class="null-faq-more-wrap"><button type="button" class="null-faq-more" aria-expanded="false" aria-controls="null-faq-extra" hidden data-more="SHOW MORE QUESTIONS (9)" data-less="SHOW LESS"><span>SHOW MORE QUESTIONS (9)</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+<script id="null-general-faq-interaction">
+(function(){
+  var root=document.getElementById('faq');
+  if(!root)return;
+  var extra=root.querySelector('#null-faq-extra'),more=root.querySelector('.null-faq-more'),box=root.querySelector('.faq-container');
+  if(!extra||!more||!box)return;
+  var rows=Array.from(box.querySelectorAll('.faq-item'));
+  function setOpen(row,open){
+    row.classList.toggle('active',open);
+    var button=row.querySelector('button'),answer=row.querySelector('.faq-answer');
+    button.setAttribute('aria-expanded',String(open));
+    answer.setAttribute('aria-hidden',String(!open));
+    answer.inert=!open;
+  }
+  rows.forEach(function(row){
+    setOpen(row,false);
+    row.querySelector('button').addEventListener('click',function(){
+      var open=!row.classList.contains('active');
+      rows.forEach(function(other){setOpen(other,other===row&&open);});
+    });
+  });
+  extra.classList.add('is-collapsed');
+  extra.inert=true;
+  extra.setAttribute('aria-hidden','true');
+  more.hidden=false;
+  more.addEventListener('click',function(){
+    var open=more.getAttribute('aria-expanded')!=='true';
+    if(!open)extra.querySelectorAll('.faq-item.active').forEach(function(row){setOpen(row,false);});
+    extra.classList.toggle('is-collapsed',!open);
+    extra.inert=!open;
+    extra.setAttribute('aria-hidden',String(!open));
+    more.setAttribute('aria-expanded',String(open));
+    more.querySelector('span').textContent=open?more.dataset.less:more.dataset.more;
+  });
+})();
+</script>
+</div>
+</section>
 
 
   <!-- ======================================================================= -->

@@ -198,3 +198,44 @@ body > .null-site-header .null-nav-panel {
     margin-right:auto;
   }
 }
+
+/* Shared FAQ: compact first six, expandable secondary questions. */
+#faq .faq-container > .faq-item:last-of-type{border-bottom:0}
+#faq .null-faq-extra{display:grid;grid-template-rows:1fr;opacity:1;transition:grid-template-rows .28s ease,opacity .2s ease}
+#faq .null-faq-extra.is-collapsed{grid-template-rows:0fr;opacity:0}
+#faq .null-faq-extra-inner{min-height:0;overflow:hidden}
+#faq .null-faq-extra:not(.is-collapsed) .faq-item:first-child{border-top:1px solid rgba(255,255,255,.07)}
+#faq .faq-item > button{gap:16px;min-height:52px;font-weight:550;line-height:1.45}
+#faq .faq-item > button > span:first-child{flex:1;min-width:0;overflow-wrap:break-word}
+#faq .faq-item .faq-icon{flex:0 0 20px;width:20px;text-align:center}
+#faq .faq-item.active > button{color:var(--accent-bright,#b27cff);background:rgba(255,255,255,.025)}
+#faq .faq-item.active .faq-icon{color:var(--accent-bright,#b27cff)}
+#faq .faq-item .faq-answer{display:grid;grid-template-rows:0fr;max-height:none!important;overflow:hidden;transition:grid-template-rows .28s ease,opacity .2s ease}
+#faq .faq-item.active .faq-answer{grid-template-rows:1fr}
+#faq .faq-answer > div{min-height:0;overflow:hidden}
+#faq .null-faq-more-wrap{display:flex;justify-content:center;margin-top:18px}
+#faq .null-faq-more[hidden]{display:none!important}
+#faq .null-faq-more{display:inline-flex;align-items:center;justify-content:center;gap:10px;max-width:100%;min-height:44px;padding:12px 19px;border:1px solid rgba(255,255,255,.19);border-radius:999px;background:#111116;color:#fff;font:700 11px/1.35 Inter,Arial,sans-serif;letter-spacing:.035em;text-align:center;cursor:pointer;transition:border-color .2s,background .2s}
+#faq .null-faq-more:hover{border-color:var(--accent-bright,#b27cff);background:#191420}
+#faq .null-faq-more:focus-visible,#faq .faq-item > button:focus-visible{outline:2px solid var(--accent-bright,#b27cff);outline-offset:-3px}
+#faq .null-faq-more svg{flex-shrink:0;transition:transform .25s ease}
+#faq .null-faq-more[aria-expanded="true"] svg{transform:rotate(180deg)}
+@media(prefers-reduced-motion:reduce){#faq .null-faq-extra,#faq .faq-item .faq-answer,#faq .null-faq-more,#faq .null-faq-more svg{transition:none!important}}
+
+/* Shared FAQ answers: readable paragraph rhythm and selective emphasis. */
+#faq .faq-answer > div{padding-top:0;padding-bottom:0}
+#faq .faq-answer > div > p{margin:0!important;padding:0!important;color:rgba(255,255,255,.77)!important;font-size:13px!important;font-weight:400!important;line-height:1.7!important;overflow-wrap:break-word}
+#faq .faq-answer > div > p + p{margin-top:10px!important}
+#faq .faq-answer > div > p:first-child{padding-top:8px!important}
+#faq .faq-answer > div > p:last-child{padding-bottom:18px!important}
+#faq .faq-answer strong{font-weight:700!important;color:#fff!important}
+@media(min-width:768px){#faq .faq-answer > div > p{font-size:14px!important}}
+
+/* FAQ heading and waitlist CTA: match storefront visual treatment. */
+#faq h2{font:800 clamp(30px,4vw,42px)/1.12 Unbounded,Inter,sans-serif;letter-spacing:-.055em;text-transform:uppercase;text-align:left;color:#fff}
+#faq a[href="#waitlist-form"]{border:1px solid rgba(139,92,246,.48);background:rgba(18,14,32,.75);box-shadow:0 0 18px rgba(124,58,237,.18),inset 0 0 12px rgba(139,92,246,.12);text-transform:uppercase}
+#faq a[href="#waitlist-form"]:hover{border-color:#b990ff;background:#211333}
+#faq .faq-item .faq-answer a{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:800px){#faq h2{font-size:clamp(19px,5.9vw,28px);line-height:1.18}}
+@media(max-width:767px){#faq h2{text-align:center}#faq a[href="#waitlist-form"]{align-self:center}}
+@media(min-width:1024px){#faq>div:first-child{box-sizing:border-box;width:100%;max-width:1100px;padding-inline:32px;margin-inline:auto}}

@@ -1732,7 +1732,7 @@
     .null-nav-signup { min-height: 0; flex-shrink: 1; overflow-y: auto; }
   </style>
   <!-- NULL navigation stylesheet placement validated for deployment. -->
-  <link rel="stylesheet" href="/assets/hero.css?v=6">
+  <link rel="stylesheet" href="/assets/hero.css?v=7">
 </head>
 <body class="selection:bg-purple-600 selection:text-white">
 
@@ -2187,12 +2187,8 @@
       <!-- Header Row with Right CTA Button -->
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
         <div>
-          <span class="block text-[11px] font-bold uppercase tracking-[0.08em] text-[#8b5cf6] mb-2.5">
-            Întrebări frecvente
-          </span>
           <h2 class="font-display font-bold text-[26px] sm:text-[33px] leading-[1.15] text-white">
-            Întrebări<br />
-            frecvente.
+            Întrebări frecvente.
           </h2>
         </div>
 
@@ -2207,131 +2203,69 @@
 
       <!-- Accordion Box -->
       <div class="faq-container overflow-hidden">
-
-        <!-- Question 1 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Pliculețele NULL conțin nicotină?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-            Nu. Toate pliculețele NULL sunt 100% fără nicotină și fără tutun. Sunt formulate cu ingrediente funcționale susținute de cercetări științifice, precum nootropice, cafeină naturală, adaptogeni și substanțe care susțin somnul.
-          </p>
-          </div>
-        </div>
-
-        <!-- Question 2 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Pliculețele NULL sunt sigure?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-            Da. Pliculețele NULL sunt fabricate din fibre vegetale adecvate utilizării alimentare. Conțin vitamine funcționale, aminoacizi și extracte botanice testate riguros, în doze sigure și eficiente.
-          </p>
-          </div>
-        </div>
-
-        <!-- Question 3 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Cum funcționează?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-            E simplu: pune un pliculeț între buza superioară și gingie. Ingredientele active se absorb rapid prin mucoasa bucală și sunt concepute să susțină concentrarea, energia sau relaxarea. Totul fără fum și fără zahăr.
-          </p>
-          </div>
-        </div>
-
-        <!-- Question 4 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Când se lansează NULL?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-1"><span>NULL conține nicotină?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-1" class="faq-answer px-5 sm:px-6"><div><p>NULL înseamnă zero. Toate pliculețele noastre conțin <strong>0% nicotină și 0% tutun</strong>.</p><p>În schimb, conțin ingrediente funcționale selectate pentru diferite momente ale zilei tale.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-2"><span>Este NULL sigur?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-2" class="faq-answer px-5 sm:px-6"><div><p>Da, <strong>atunci când sunt folosite corect și conform dozei recomandate</strong>.</p><p>Pliculețele noastre sunt fabricate într-o unitate de producție certificată, cu accent pe calitate și procese de producție controlate.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-3"><span>Cum se folosește NULL?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-3" class="faq-answer px-5 sm:px-6"><div><p>Pune pur și simplu un pliculeț <strong>între buza superioară și gingie</strong>.</p><p>Fără amestecare, fără apă, fără pregătire. După utilizare, scoate-l și aruncă-l.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-4"><span>Cât timp trebuie să țin pliculețul sub buză?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-4" class="faq-answer px-5 sm:px-6"><div><p>Recomandăm utilizarea unui pliculeț timp de maximum <strong>45 de minute</strong>. Am conceput pliculețele NULL astfel încât să te poți bucura de gustul lor intens cât mai mult timp.</p><p>Efectele ingredientelor individuale pot continua și după îndepărtarea pliculețului.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-5"><span>Pot înghiți saliva?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-5" class="faq-answer px-5 sm:px-6"><div><p>Da! Poți <strong>înghiți saliva în mod natural</strong> în timpul utilizării.</p><p>Nu trebuie să scuipi. <strong>Nu înghiți însă pliculețul în sine.</strong></p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-6"><span>Pot folosi NULL zilnic?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-6" class="faq-answer px-5 sm:px-6"><div><p>Da! Am creat NULL ca parte a rutinei tale zilnice.</p><p>Pentru fiecare variantă, recomandăm respectarea <strong>dozei zilnice indicate pe ambalaj</strong>.</p></div></div></div>
+<div id="null-faq-extra" class="null-faq-extra"><div class="null-faq-extra-inner">
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-7"><span>Când se lansează NULL?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-7" class="faq-answer px-5 sm:px-6"><div><p class="pb-4 text-[13px] leading-relaxed text-white/60">
             Pregătim primul nostru lot de producție, în ediție limitată. Lasă-ne adresa ta de e-mail pe lista de așteptare pentru acces anticipat și prețuri speciale de lansare, înaintea celorlalți.
-          </p>
-          </div>
-        </div>
-
-        <!-- Question 5 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Pot fi folosite zilnic?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-            Absolut. Pliculețele NULL sunt concepute ca un ritual zilnic simplu, fără nicotină. Alege FOCUS pentru momentele în care ai nevoie să te concentrezi la lucru sau la studiu, ENERGY înainte de antrenament ori în după-amiezile aglomerate și SLEEP când vrei să te relaxezi natural seara.
-          </p>
-          </div>
-        </div>
-
-        <!-- Question 6: Manufacturing -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Unde sunt fabricate pliculețele NULL?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-            Pliculețele NULL sunt fabricate în Estonia, într-o unitate de producție certificată din Europa. Ne mândrim că sunt produse în Uniunea Europeană.
-          </p>
-          </div>
-        </div>
-
-
-        <!-- Question 7: Team behind NULL -->
-        <div class="faq-item null-team-faq">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Cine se află în spatele brandului NULL?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">NULL este un brand nou, dar echipa din spatele lui nu este deloc la început de drum.</p>
+          </p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-8"><span>NULL creează dependență?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-8" class="faq-answer px-5 sm:px-6"><div><p>NULL <strong>nu conține nicotină</strong>, care creează dependență.</p><p>Varianta ENERGY conține însă <strong>cofeină, care poate duce la dependență în cazul consumului regulat</strong>.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-9"><span>Este normală furnicătura sub buză?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-9" class="faq-answer px-5 sm:px-6"><div><p>Da! <strong>Furnicăturile</strong> pot însoți eliberarea ingredientelor din pliculeț.</p><p><strong>NULL ENERGY oferă cea mai intensă senzație</strong>. Am ales intenționat un efect senzorial mai pronunțat, deoarece știm că unii dintre voi îl cunosc de la pliculețele cu nicotină.</p><p><strong>În caz de durere sau iritație, scoate pliculețul.</strong></p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-10"><span>Pot combina variantele NULL?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-10" class="faq-answer px-5 sm:px-6"><div><p>Am creat <strong>FOCUS, ENERGY și SLEEP</strong> pentru diferite momente ale zilei tale.</p><p>Când le combini, ține întotdeauna cont de <strong>ingrediente și de doza recomandată</strong> pentru fiecare formulă.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-11"><span>Pot folosi același pliculeț de mai multe ori?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-11" class="faq-answer px-5 sm:px-6"><div><p>Fiecare pliculeț este destinat <strong>unei singure utilizări</strong>. Data viitoare, folosește pur și simplu unul nou.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-12"><span>Am nevoie de experiență cu pliculețele?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-12" class="faq-answer px-5 sm:px-6"><div><p>Deloc! <strong>NULL este simplu de utilizat</strong>, chiar dacă nu ai mai încercat niciodată un produs similar.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-13"><span>Unde este fabricat NULL?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-13" class="faq-answer px-5 sm:px-6"><div><p>Made in Europe. Toate pliculețele noastre sunt fabricate într-o <strong>unitate modernă de producție certificată ISO, în Tallinn, Estonia</strong>.</p><p>De la selectarea materiilor prime până la ambalarea finală, punem accent pe calitate, igienă și consecvența fiecărui produs.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-14"><span>Pot folosi NULL în public?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-14" class="faq-answer px-5 sm:px-6"><div><p>Sigur! <strong>Pliculețele sunt discrete</strong> și nu ai nevoie de apă sau pregătire. Ia-le pur și simplu cu tine oriunde mergi.</p></div></div></div>
+<div class="faq-item null-team-faq"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-15"><span>Cine se află în spatele brandului NULL?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-15" class="faq-answer px-5 sm:px-6"><div><p class="pb-4 text-[13px] leading-relaxed text-white/60">NULL este un brand nou, dar echipa din spatele lui nu este deloc la început de drum.</p>
             <p class="pb-4 text-[13px] leading-relaxed text-white/60">În spatele NULL se află oamenii care au construit și <a href="https://teenwear.eu/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:text-white">Teenwear.eu</a>, un magazin online de modă care deservește clienți din diferite țări europene.</p>
             <p class="pb-4 text-[13px] leading-relaxed text-white/60">Avem experiență în vânzări internaționale, un depozit pregătit în Slovacia și parteneri de curierat cu care avem contracte.</p>
             <p class="pb-4 text-[13px] leading-relaxed text-white/60">Astfel, avem tot ce ne trebuie pentru a lansa NULL în curând și pentru a-l aduce treptat clienților din întreaga Europă.</p>
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60"><strong class="text-white/90">Brand nou. Echipă cu experiență. Planuri mari.</strong></p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+            <p class="pb-4 text-[13px] leading-relaxed text-white/60"><strong class="text-white/90">Brand nou. Echipă cu experiență. Planuri mari.</strong></p></div></div></div>
+</div></div>
+</div>
+<div class="null-faq-more-wrap"><button type="button" class="null-faq-more" aria-expanded="false" aria-controls="null-faq-extra" hidden data-more="AFIȘEAZĂ ALTE ÎNTREBĂRI (9)" data-less="AFIȘEAZĂ MAI PUȚIN"><span>AFIȘEAZĂ ALTE ÎNTREBĂRI (9)</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+<script id="null-general-faq-interaction">
+(function(){
+  var root=document.getElementById('faq');
+  if(!root)return;
+  var extra=root.querySelector('#null-faq-extra'),more=root.querySelector('.null-faq-more'),box=root.querySelector('.faq-container');
+  if(!extra||!more||!box)return;
+  var rows=Array.from(box.querySelectorAll('.faq-item'));
+  function setOpen(row,open){
+    row.classList.toggle('active',open);
+    var button=row.querySelector('button'),answer=row.querySelector('.faq-answer');
+    button.setAttribute('aria-expanded',String(open));
+    answer.setAttribute('aria-hidden',String(!open));
+    answer.inert=!open;
+  }
+  rows.forEach(function(row){
+    setOpen(row,false);
+    row.querySelector('button').addEventListener('click',function(){
+      var open=!row.classList.contains('active');
+      rows.forEach(function(other){setOpen(other,other===row&&open);});
+    });
+  });
+  extra.classList.add('is-collapsed');
+  extra.inert=true;
+  extra.setAttribute('aria-hidden','true');
+  more.hidden=false;
+  more.addEventListener('click',function(){
+    var open=more.getAttribute('aria-expanded')!=='true';
+    if(!open)extra.querySelectorAll('.faq-item.active').forEach(function(row){setOpen(row,false);});
+    extra.classList.toggle('is-collapsed',!open);
+    extra.inert=!open;
+    extra.setAttribute('aria-hidden',String(!open));
+    more.setAttribute('aria-expanded',String(open));
+    more.querySelector('span').textContent=open?more.dataset.less:more.dataset.more;
+  });
+})();
+</script>
+</div>
+</section>
 
 
   <!-- ======================================================================= -->

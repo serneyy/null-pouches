@@ -1740,7 +1740,7 @@
     .null-nav-signup { min-height: 0; flex-shrink: 1; overflow-y: auto; }
   </style>
   <!-- NULL navigation stylesheet placement validated for deployment. -->
-  <link rel="stylesheet" href="/assets/hero.css?v=6">
+  <link rel="stylesheet" href="/assets/hero.css?v=7">
 </head>
 <body class="selection:bg-purple-600 selection:text-white">
 
@@ -2200,12 +2200,8 @@
       <!-- Header Row with Right CTA Button -->
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
         <div>
-          <span class="block text-[11px] font-bold uppercase tracking-[0.08em] text-[#8b5cf6] mb-2.5">
-            FAQ
-          </span>
           <h2 class="font-display font-bold text-[26px] sm:text-[33px] leading-[1.15] text-white">
-            Questions<br />
-            fréquentes.
+            Questions fréquentes.
           </h2>
         </div>
 
@@ -2220,131 +2216,69 @@
 
       <!-- Accordion Box -->
       <div class="faq-container overflow-hidden">
-
-        <!-- Question 1 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Les sachets NULL contiennent-ils de la nicotine ?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-              Non. Tous les sachets NULL sont 100 % sans nicotine et sans tabac. Ils sont formulés uniquement avec des ingrédients fonctionnels appuyés par la science, comme des nootropiques, de la caféine naturelle, des adaptogènes et des ingrédients favorisant le sommeil.
-            </p>
-          </div>
-        </div>
-
-        <!-- Question 2 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Les sachets NULL sont-ils sûrs ?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-              Oui. Les sachets NULL sont fabriqués à partir de fibres végétales de qualité alimentaire et contiennent des vitamines fonctionnelles, des acides aminés et des extraits botaniques rigoureusement testés, à des dosages sûrs et efficaces.
-            </p>
-          </div>
-        </div>
-
-        <!-- Question 3 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Comment fonctionnent-ils ?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-              Placez simplement un sachet entre votre lèvre supérieure et votre gencive. Les ingrédients actifs sont absorbés rapidement par la muqueuse buccale pour agir sur la concentration, l’énergie ou la détente, sans fumée ni sucre.
-            </p>
-          </div>
-        </div>
-
-        <!-- Question 4 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Quand NULL sera-t-il lancé ?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-1"><span>NULL contient-il de la nicotine ?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-1" class="faq-answer px-5 sm:px-6"><div><p>NULL signifie zéro. Tous nos sachets contiennent <strong>0 % de nicotine et 0 % de tabac</strong>.</p><p>Ils contiennent à la place des ingrédients fonctionnels sélectionnés pour différents moments de votre journée.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-2"><span>NULL est-il sûr ?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-2" class="faq-answer px-5 sm:px-6"><div><p>Oui, <strong>lorsqu’il est utilisé correctement et conformément à la dose recommandée</strong>.</p><p>Nos sachets sont fabriqués dans un site de production certifié, avec une attention particulière portée à la qualité et à la maîtrise des procédés de fabrication.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-3"><span>Comment utiliser NULL ?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-3" class="faq-answer px-5 sm:px-6"><div><p>Placez simplement un sachet <strong>entre votre lèvre supérieure et votre gencive</strong>.</p><p>Pas de mélange, pas d’eau, pas de préparation. Après utilisation, retirez-le et jetez-le.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-4"><span>Combien de temps garder un sachet sous la lèvre ?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-4" class="faq-answer px-5 sm:px-6"><div><p>Nous recommandons d’utiliser un sachet pendant <strong>45 minutes au maximum</strong>. Nous avons conçu les sachets NULL pour que vous puissiez profiter de leur saveur distinctive le plus longtemps possible.</p><p>Les effets de certains ingrédients peuvent persister après le retrait du sachet.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-5"><span>Puis-je avaler ma salive ?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-5" class="faq-answer px-5 sm:px-6"><div><p>Oui ! Vous pouvez <strong>avaler votre salive naturellement</strong> pendant l’utilisation.</p><p>Il n’est pas nécessaire de cracher. <strong>N’avalez toutefois pas le sachet lui-même.</strong></p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-6"><span>Puis-je utiliser NULL tous les jours ?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-6" class="faq-answer px-5 sm:px-6"><div><p>Oui ! Nous avons créé NULL pour l’intégrer à votre routine quotidienne.</p><p>Pour chaque variante, nous recommandons de respecter la <strong>dose journalière indiquée sur l’emballage</strong>.</p></div></div></div>
+<div id="null-faq-extra" class="null-faq-extra"><div class="null-faq-extra-inner">
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-7"><span>Quand NULL sera-t-il lancé ?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-7" class="faq-answer px-5 sm:px-6"><div><p class="pb-4 text-[13px] leading-relaxed text-white/60">
               Nous préparons bientôt notre premier lot de production en édition limitée. Inscrivez votre adresse e-mail sur la liste d’attente ci-dessus pour bénéficier d’un accès anticipé et de tarifs de lancement exclusifs avant tout le monde.
-            </p>
-          </div>
-        </div>
-
-        <!-- Question 5 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Puis-je les utiliser tous les jours ?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-              Absolument. Les sachets NULL sont conçus comme un rituel quotidien simple : utilisez FOCUS pour un travail qui demande une concentration intense, ENERGY avant le sport ou pendant les après-midi chargés, et SLEEP pour vous détendre naturellement le soir.
-            </p>
-          </div>
-        </div>
-
-        <!-- Question 6: Manufacturing -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Où sont fabriqués les sachets NULL ?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-              Les sachets NULL sont fabriqués en Estonie, en Europe, dans une usine de production certifiée. Fièrement fabriqués dans l’UE.
-            </p>
-          </div>
-        </div>
-
-
-        <!-- Question 7: Team behind NULL -->
-        <div class="faq-item null-team-faq">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Qui se cache derrière la marque NULL ?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">NULL est une nouvelle marque, mais l’équipe qui la porte est loin d’être débutante.</p>
+            </p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-8"><span>NULL crée-t-il une dépendance ?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-8" class="faq-answer px-5 sm:px-6"><div><p>NULL ne contient <strong>pas de nicotine addictive</strong>.</p><p>La variante ENERGY contient toutefois de la <strong>caféine, qui peut entraîner une dépendance en cas de consommation régulière</strong>.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-9"><span>Les picotements sous la lèvre sont-ils normaux ?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-9" class="faq-answer px-5 sm:px-6"><div><p>Oui ! Des <strong>picotements</strong> peuvent accompagner la libération des ingrédients du sachet.</p><p><strong>NULL ENERGY procure la sensation la plus intense</strong>. Nous avons choisi cet effet sensoriel plus marqué, car certains d’entre vous le connaissent déjà avec les sachets de nicotine.</p><p><strong>En cas de douleur ou d’irritation, retirez le sachet.</strong></p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-10"><span>Puis-je combiner les variantes NULL ?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-10" class="faq-answer px-5 sm:px-6"><div><p>Nous avons créé <strong>FOCUS, ENERGY et SLEEP</strong> pour différents moments de votre journée.</p><p>Lorsque vous les combinez, tenez toujours compte des <strong>ingrédients et de la dose recommandée</strong> de chaque formule.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-11"><span>Puis-je réutiliser un sachet ?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-11" class="faq-answer px-5 sm:px-6"><div><p>Chaque sachet est conçu pour <strong>un usage unique</strong>. Prenez simplement un nouveau sachet la prochaine fois.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-12"><span>Faut-il avoir déjà utilisé des sachets ?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-12" class="faq-answer px-5 sm:px-6"><div><p>Pas du tout ! <strong>NULL est facile à utiliser</strong>, même si vous n’avez jamais essayé de produit similaire.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-13"><span>Où NULL est-il fabriqué ?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-13" class="faq-answer px-5 sm:px-6"><div><p>Made in Europe. Tous nos sachets sont fabriqués dans un <strong>site de production moderne certifié ISO à Tallinn, en Estonie</strong>.</p><p>De la sélection des ingrédients à l’emballage final, nous privilégions la qualité, l’hygiène et la régularité de chaque produit.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-14"><span>Puis-je utiliser NULL en public ?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-14" class="faq-answer px-5 sm:px-6"><div><p>Bien sûr ! <strong>Les sachets sont discrets</strong> et ne nécessitent ni eau ni préparation. Emportez-les simplement partout avec vous.</p></div></div></div>
+<div class="faq-item null-team-faq"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-15"><span>Qui se cache derrière la marque NULL ?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-15" class="faq-answer px-5 sm:px-6"><div><p class="pb-4 text-[13px] leading-relaxed text-white/60">NULL est une nouvelle marque, mais l’équipe qui la porte est loin d’être débutante.</p>
             <p class="pb-4 text-[13px] leading-relaxed text-white/60">Derrière NULL se trouvent les personnes qui ont également créé <a href="https://teenwear.eu/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:text-white">Teenwear.eu</a>, une boutique de mode en ligne qui sert des clients dans différents pays d’Europe.</p>
             <p class="pb-4 text-[13px] leading-relaxed text-white/60">Nous avons de l’expérience dans la vente à l’international, un entrepôt prêt en Slovaquie et des partenaires de livraison sous contrat.</p>
             <p class="pb-4 text-[13px] leading-relaxed text-white/60">Nous avons donc tout ce qu’il faut pour lancer NULL très bientôt et le proposer progressivement aux clients partout en Europe.</p>
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60"><strong class="text-white/90">Nouvelle marque. Équipe expérimentée. Grandes ambitions.</strong></p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+            <p class="pb-4 text-[13px] leading-relaxed text-white/60"><strong class="text-white/90">Nouvelle marque. Équipe expérimentée. Grandes ambitions.</strong></p></div></div></div>
+</div></div>
+</div>
+<div class="null-faq-more-wrap"><button type="button" class="null-faq-more" aria-expanded="false" aria-controls="null-faq-extra" hidden data-more="AFFICHER PLUS DE QUESTIONS (9)" data-less="AFFICHER MOINS"><span>AFFICHER PLUS DE QUESTIONS (9)</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+<script id="null-general-faq-interaction">
+(function(){
+  var root=document.getElementById('faq');
+  if(!root)return;
+  var extra=root.querySelector('#null-faq-extra'),more=root.querySelector('.null-faq-more'),box=root.querySelector('.faq-container');
+  if(!extra||!more||!box)return;
+  var rows=Array.from(box.querySelectorAll('.faq-item'));
+  function setOpen(row,open){
+    row.classList.toggle('active',open);
+    var button=row.querySelector('button'),answer=row.querySelector('.faq-answer');
+    button.setAttribute('aria-expanded',String(open));
+    answer.setAttribute('aria-hidden',String(!open));
+    answer.inert=!open;
+  }
+  rows.forEach(function(row){
+    setOpen(row,false);
+    row.querySelector('button').addEventListener('click',function(){
+      var open=!row.classList.contains('active');
+      rows.forEach(function(other){setOpen(other,other===row&&open);});
+    });
+  });
+  extra.classList.add('is-collapsed');
+  extra.inert=true;
+  extra.setAttribute('aria-hidden','true');
+  more.hidden=false;
+  more.addEventListener('click',function(){
+    var open=more.getAttribute('aria-expanded')!=='true';
+    if(!open)extra.querySelectorAll('.faq-item.active').forEach(function(row){setOpen(row,false);});
+    extra.classList.toggle('is-collapsed',!open);
+    extra.inert=!open;
+    extra.setAttribute('aria-hidden',String(!open));
+    more.setAttribute('aria-expanded',String(open));
+    more.querySelector('span').textContent=open?more.dataset.less:more.dataset.more;
+  });
+})();
+</script>
+</div>
+</section>
 
 
   <!-- ======================================================================= -->

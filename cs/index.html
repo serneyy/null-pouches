@@ -1732,7 +1732,7 @@
     .null-nav-signup { min-height: 0; flex-shrink: 1; overflow-y: auto; }
   </style>
   <!-- NULL navigation stylesheet placement validated for deployment. -->
-  <link rel="stylesheet" href="/assets/hero.css?v=6">
+  <link rel="stylesheet" href="/assets/hero.css?v=7">
 </head>
 <body class="selection:bg-purple-600 selection:text-white">
 
@@ -2187,12 +2187,8 @@
       <!-- Header Row with Right CTA Button -->
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
         <div>
-          <span class="block text-[11px] font-bold uppercase tracking-[0.08em] text-[#8b5cf6] mb-2.5">
-            Časté otázky
-          </span>
           <h2 class="font-display font-bold text-[26px] sm:text-[33px] leading-[1.15] text-white">
-            Časté<br />
-            otázky.
+            Časté otázky.
           </h2>
         </div>
 
@@ -2207,131 +2203,69 @@
 
       <!-- Accordion Box -->
       <div class="faq-container overflow-hidden">
-
-        <!-- Question 1 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Obsahují sáčky NULL nikotin?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-            Ne. Všechny sáčky NULL jsou 100% bez nikotinu i tabáku. Jsou sestavené z funkčních složek podložených vědeckými poznatky, například nootropik, přírodního kofeinu, adaptogenů a látek na podporu spánku.
-          </p>
-          </div>
-        </div>
-
-        <!-- Question 2 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Jsou sáčky NULL bezpečné?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-            Ano. Sáčky NULL jsou vyrobené z rostlinných vláken vhodných pro potravinářské použití. Obsahují důkladně testované funkční vitamíny, aminokyseliny a rostlinné extrakty v bezpečných a účinných dávkách.
-          </p>
-          </div>
-        </div>
-
-        <!-- Question 3 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Jak fungují?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-            Stačí vložit jeden sáček mezi horní ret a dáseň. Účinné látky se rychle vstřebávají přes ústní sliznici a působí na podporu soustředění, energie nebo uvolnění. A to bez kouře i cukru.
-          </p>
-          </div>
-        </div>
-
-        <!-- Question 4 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Kdy bude NULL dostupný?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-1"><span>Obsahuje NULL nikotin?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-1" class="faq-answer px-5 sm:px-6"><div><p>NULL znamená nula. Všechny naše sáčky obsahují <strong>0 % nikotinu a 0 % tabáku</strong>.</p><p>Místo nich obsahují funkční ingredience vybrané pro různé chvíle tvého dne.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-2"><span>Je NULL bezpečný?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-2" class="faq-answer px-5 sm:px-6"><div><p>Ano, <strong>při správném používání a dodržování doporučeného dávkování</strong>.</p><p>Naše sáčky vyrábíme v certifikovaném výrobním závodě s důrazem na kvalitu a kontrolované výrobní procesy.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-3"><span>Jak se NULL používá?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-3" class="faq-answer px-5 sm:px-6"><div><p>Jednoduše vlož sáček <strong>mezi horní ret a dáseň</strong>.</p><p>Žádné míchání, žádná voda, žádná příprava. Po použití ho vyjmi a vyhoď.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-4"><span>Jak dlouho mám nechat sáček pod rtem?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-4" class="faq-answer px-5 sm:px-6"><div><p>Sáček doporučujeme používat maximálně <strong>45 minut</strong>. Sáčky NULL jsme navrhli tak, aby sis jejich výraznou chuť mohl vychutnávat co nejdéle.</p><p>Účinek jednotlivých ingrediencí může přetrvávat i po vyjmutí sáčku.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-5"><span>Mohu polykat sliny?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-5" class="faq-answer px-5 sm:px-6"><div><p>Ano! Během používání můžeš <strong>přirozeně polykat sliny</strong>.</p><p>Nemusíš nic vyplivovat. <strong>Samotný sáček ale nepolykej.</strong></p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-6"><span>Mohu NULL používat každý den?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-6" class="faq-answer px-5 sm:px-6"><div><p>Ano! NULL jsme vytvořili jako součást tvé každodenní rutiny.</p><p>U každé varianty doporučujeme dodržovat <strong>denní dávku uvedenou na obalu</strong>.</p></div></div></div>
+<div id="null-faq-extra" class="null-faq-extra"><div class="null-faq-extra-inner">
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-7"><span>Kdy bude NULL dostupný?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-7" class="faq-answer px-5 sm:px-6"><div><p class="pb-4 text-[13px] leading-relaxed text-white/60">
             Právě připravujeme naši první limitovanou výrobní sérii. Zadej svůj e-mail na čekací listinu a získej přednostní přístup i exkluzivní úvodní ceny dřív než ostatní.
-          </p>
-          </div>
-        </div>
-
-        <!-- Question 5 -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Můžu je používat každý den?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-            Rozhodně. Sáčky NULL jsou navržené jako jednoduchý každodenní rituál bez nikotinu. Sáhni po FOCUS, když se chceš naplno soustředit na práci či učení, po ENERGY před tréninkem nebo během nabitého odpoledne a po SLEEP, když chceš večer přirozeně vypnout.
-          </p>
-          </div>
-        </div>
-
-        <!-- Question 6: Manufacturing -->
-        <div class="faq-item">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Kde se sáčky NULL vyrábějí?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">
-            Sáčky NULL se vyrábějí v Estonsku, v certifikovaném výrobním závodě v Evropě. Jsme hrdí na to, že pocházejí z Evropské unie.
-          </p>
-          </div>
-        </div>
-
-
-        <!-- Question 7: Team behind NULL -->
-        <div class="faq-item null-team-faq">
-          <button
-            type="button"
-            onclick="toggleFaq(this)"
-            class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer"
-          >
-            <span>Kdo stojí za značkou NULL?</span>
-            <span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none">+</span>
-          </button>
-          <div class="faq-answer px-5 sm:px-6">
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60">NULL je nová značka, ale tým, který za ní stojí, rozhodně nejsou žádní nováčci.</p>
+          </p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-8"><span>Je NULL návykový?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-8" class="faq-answer px-5 sm:px-6"><div><p>NULL <strong>neobsahuje návykový nikotin</strong>.</p><p>U varianty ENERGY je však třeba počítat s obsahem <strong>kofeinu, který může při pravidelném používání vést k návyku</strong>.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-9"><span>Je brnění pod rtem normální?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-9" class="faq-answer px-5 sm:px-6"><div><p>Ano! <strong>Brnění</strong> může doprovázet uvolňování ingrediencí ze sáčku.</p><p><strong>Nejintenzivnější pocit má NULL ENERGY</strong>, u kterého jsme záměrně zvolili výraznější senzorický efekt, protože víme, že někteří z vás jsou na něj zvyklí z nikotinových sáčků.</p><p><strong>Při bolesti nebo podráždění sáček vyjmi.</strong></p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-10"><span>Mohu kombinovat varianty NULL?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-10" class="faq-answer px-5 sm:px-6"><div><p><strong>FOCUS, ENERGY a SLEEP</strong> jsme vytvořili pro různé chvíle tvého dne.</p><p>Při jejich kombinování vždy zohledni <strong>složení a doporučené dávkování</strong> jednotlivých receptur.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-11"><span>Mohu jeden sáček použít vícekrát?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-11" class="faq-answer px-5 sm:px-6"><div><p>Každý sáček je určen k <strong>jednorázovému použití</strong>. Příště jednoduše sáhni po novém.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-12"><span>Potřebuji zkušenosti se sáčky?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-12" class="faq-answer px-5 sm:px-6"><div><p>Vůbec ne! <strong>NULL se snadno používá</strong>, i když jsi podobný produkt ještě nikdy nevyzkoušel.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-13"><span>Kde se vyrábí NULL?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-13" class="faq-answer px-5 sm:px-6"><div><p>Made in Europe. Všechny naše sáčky se vyrábějí v moderním <strong>výrobním závodě s certifikací ISO v Tallinnu v Estonsku</strong>.</p><p>Od výběru surovin až po finální balení klademe důraz na kvalitu, hygienu a konzistentnost každého produktu.</p></div></div></div>
+<div class="faq-item"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-14"><span>Mohu NULL používat na veřejnosti?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-14" class="faq-answer px-5 sm:px-6"><div><p>Jasně! <strong>Sáčky jsou diskrétní</strong>, nepotřebuješ vodu ani žádnou přípravu. Jednoduše si je vezmi kamkoliv.</p></div></div></div>
+<div class="faq-item null-team-faq"><button type="button" class="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between text-[13.5px] sm:text-[14px] text-white/85 hover:text-white transition-colors cursor-pointer" aria-expanded="false" aria-controls="null-faq-answer-15"><span>Kdo stojí za značkou NULL?</span><span class="faq-icon text-white/70 text-lg font-light transition-transform duration-200 leading-none" aria-hidden="true">+</span></button><div id="null-faq-answer-15" class="faq-answer px-5 sm:px-6"><div><p class="pb-4 text-[13px] leading-relaxed text-white/60">NULL je nová značka, ale tým, který za ní stojí, rozhodně nejsou žádní nováčci.</p>
             <p class="pb-4 text-[13px] leading-relaxed text-white/60">Za NULL stojí lidé, kteří vybudovali také <a href="https://teenwear.eu/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:text-white">Teenwear.eu</a>, internetový obchod s módou, který obsluhuje zákazníky z různých evropských zemí.</p>
             <p class="pb-4 text-[13px] leading-relaxed text-white/60">Máme zkušenosti s mezinárodním prodejem, připravený sklad na Slovensku a smluvně zajištěné dopravní partnery.</p>
             <p class="pb-4 text-[13px] leading-relaxed text-white/60">Díky tomu máme vše potřebné k tomu, abychom NULL už brzy uvedli na trh a postupně ho přinesli zákazníkům po celé Evropě.</p>
-            <p class="pb-4 text-[13px] leading-relaxed text-white/60"><strong class="text-white/90">Nová značka. Zkušený tým. Velké plány.</strong></p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+            <p class="pb-4 text-[13px] leading-relaxed text-white/60"><strong class="text-white/90">Nová značka. Zkušený tým. Velké plány.</strong></p></div></div></div>
+</div></div>
+</div>
+<div class="null-faq-more-wrap"><button type="button" class="null-faq-more" aria-expanded="false" aria-controls="null-faq-extra" hidden data-more="ZOBRAZIT DALŠÍ OTÁZKY (9)" data-less="ZOBRAZIT MÉNĚ"><span>ZOBRAZIT DALŠÍ OTÁZKY (9)</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+<script id="null-general-faq-interaction">
+(function(){
+  var root=document.getElementById('faq');
+  if(!root)return;
+  var extra=root.querySelector('#null-faq-extra'),more=root.querySelector('.null-faq-more'),box=root.querySelector('.faq-container');
+  if(!extra||!more||!box)return;
+  var rows=Array.from(box.querySelectorAll('.faq-item'));
+  function setOpen(row,open){
+    row.classList.toggle('active',open);
+    var button=row.querySelector('button'),answer=row.querySelector('.faq-answer');
+    button.setAttribute('aria-expanded',String(open));
+    answer.setAttribute('aria-hidden',String(!open));
+    answer.inert=!open;
+  }
+  rows.forEach(function(row){
+    setOpen(row,false);
+    row.querySelector('button').addEventListener('click',function(){
+      var open=!row.classList.contains('active');
+      rows.forEach(function(other){setOpen(other,other===row&&open);});
+    });
+  });
+  extra.classList.add('is-collapsed');
+  extra.inert=true;
+  extra.setAttribute('aria-hidden','true');
+  more.hidden=false;
+  more.addEventListener('click',function(){
+    var open=more.getAttribute('aria-expanded')!=='true';
+    if(!open)extra.querySelectorAll('.faq-item.active').forEach(function(row){setOpen(row,false);});
+    extra.classList.toggle('is-collapsed',!open);
+    extra.inert=!open;
+    extra.setAttribute('aria-hidden',String(!open));
+    more.setAttribute('aria-expanded',String(open));
+    more.querySelector('span').textContent=open?more.dataset.less:more.dataset.more;
+  });
+})();
+</script>
+</div>
+</section>
 
 
   <!-- ======================================================================= -->
