@@ -245,7 +245,7 @@ body > .null-site-header .null-nav-panel {
   font:800 clamp(30px,4vw,42px)/1.12 Unbounded,Inter,sans-serif;
   letter-spacing:-.055em;
   text-transform:uppercase;
-  text-align:left;
+  text-align:center;
   color:#fff;
 }
 #ingredients h2 .null-ingredients-title__accent {
